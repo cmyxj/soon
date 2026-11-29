@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:46:14.981711",
+  "generated_at": "2026-11-29T06:41:54.981407",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,8 +37,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 162,
-      "hypes": 162,
+      "popularity": 163,
+      "hypes": 163,
       "rating": null
     },
     {
@@ -164,8 +164,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -191,9 +191,9 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
-        "ps",
         "sw",
+        "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -242,8 +242,8 @@
       "title_en": "Rayman Legends Retold",
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -259,8 +259,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10017364/",
         "sw2": "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/"
       },
-      "popularity": 63,
-      "hypes": 63,
+      "popularity": 64,
+      "hypes": 64,
       "rating": null
     },
     {
@@ -294,8 +294,8 @@
       "title_en": "Hela: Of Mice & Magic",
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -344,9 +344,9 @@
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
-        "sw2",
-        "ps",
         "sw",
+        "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
@@ -395,8 +395,8 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
+        "sw2",
         "pc"
       ],
       "tags": [
