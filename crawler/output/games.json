@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:41:54.981407",
+  "generated_at": "2026-11-29T20:13:35.292410",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 140,
-      "hypes": 140,
+      "popularity": 141,
+      "hypes": 141,
       "rating": null
     },
     {
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -139,8 +139,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -191,10 +191,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "pc",
         "sw",
-        "ps",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -242,9 +242,9 @@
       "title_en": "Rayman Legends Retold",
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -269,8 +269,8 @@
       "title_en": "Mudang: Two Hearts",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -294,9 +294,9 @@
       "title_en": "Hela: Of Mice & Magic",
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Puzzle",
@@ -311,8 +311,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10012485/",
         "sw2": "https://www.nintendo.com/us/store/products/hela-of-mice-and-magic-switch-2/"
       },
-      "popularity": 52,
-      "hypes": 52,
+      "popularity": 53,
+      "hypes": 53,
       "rating": null
     },
     {
@@ -344,10 +344,10 @@
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
+        "pc",
         "sw",
-        "ps",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Puzzle",
@@ -395,9 +395,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -422,8 +422,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Adventure"
@@ -469,8 +469,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -494,8 +494,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Adventure",
