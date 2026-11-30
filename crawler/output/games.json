@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:13:35.292410",
+  "generated_at": "2026-11-30T07:24:02.230866",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 445,
-      "hypes": 445,
+      "popularity": 446,
+      "hypes": 446,
       "rating": null
     },
     {
@@ -38,8 +38,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw2",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 124,
-      "hypes": 124,
+      "popularity": 125,
+      "hypes": 125,
       "rating": null
     },
     {
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 103,
-      "hypes": 103,
+      "popularity": 104,
+      "hypes": 104,
       "rating": null
     },
     {
@@ -165,8 +165,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw2",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -192,9 +192,9 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw",
+        "ps",
         "sw2",
-        "ps"
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -243,8 +243,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw2",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -295,8 +295,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw2",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Puzzle",
@@ -345,9 +345,9 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw",
+        "ps",
         "sw2",
-        "ps"
+        "sw"
       ],
       "tags": [
         "Puzzle",
@@ -396,8 +396,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw2",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
