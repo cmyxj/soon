@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:34:23.344415",
+  "generated_at": "2026-12-02T10:31:05.586751",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 447,
-      "hypes": 447,
+      "popularity": 449,
+      "hypes": 449,
       "rating": null
     },
     {
@@ -38,8 +38,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 163,
-      "hypes": 163,
+      "popularity": 164,
+      "hypes": 164,
       "rating": null
     },
     {
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 142,
-      "hypes": 142,
+      "popularity": 143,
+      "hypes": 143,
       "rating": null
     },
     {
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 125,
-      "hypes": 125,
+      "popularity": 127,
+      "hypes": 127,
       "rating": null
     },
     {
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 120,
-      "hypes": 120,
+      "popularity": 121,
+      "hypes": 121,
       "rating": null
     },
     {
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 104,
-      "hypes": 104,
+      "popularity": 105,
+      "hypes": 105,
       "rating": null
     },
     {
@@ -165,8 +165,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -191,10 +191,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "sw",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -243,8 +243,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -261,31 +261,6 @@
       },
       "popularity": 64,
       "hypes": 64,
-      "rating": null
-    },
-    {
-      "id": 348199,
-      "title": "巫女：双心",
-      "title_en": "Mudang: Two Hearts",
-      "cat": "new",
-      "plats": [
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Shooter",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-31T00:00:00",
-      "desc": "叙事驱动的第三人称动作游戏，讲述巫女与双心的故事。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9xzl.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2889030/MUDANG_Two_Hearts/",
-        "ps": "https://store.playstation.com"
-      },
-      "popularity": 61,
-      "hypes": 61,
       "rating": null
     },
     {
@@ -312,15 +287,38 @@
       "rating": null
     },
     {
+      "id": 361859,
+      "title": "战锤40K：战争黎明 IV",
+      "title_en": "Warhammer 40,000: Dawn of War IV",
+      "cat": "new",
+      "plats": [
+        "pc"
+      ],
+      "tags": [
+        "Real Time Strategy (RTS)",
+        "Simulator"
+      ],
+      "retro": false,
+      "date": "2026-12-03T00:00:00",
+      "desc": "回归RTS系列根源，深度策略战斗，战锤40K宇宙全新篇章。",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxx.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2272360"
+      },
+      "popularity": 38,
+      "hypes": 38,
+      "rating": 90.0
+    },
+    {
       "id": 236665,
       "title": "雷顿教授与蒸汽新世界",
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "sw",
+        "ps"
       ],
       "tags": [
         "Puzzle",
@@ -341,37 +339,14 @@
       "rating": null
     },
     {
-      "id": 361859,
-      "title": "战锤40K：战争黎明 IV",
-      "title_en": "Warhammer 40,000: Dawn of War IV",
-      "cat": "new",
-      "plats": [
-        "pc"
-      ],
-      "tags": [
-        "Real Time Strategy (RTS)",
-        "Simulator"
-      ],
-      "retro": false,
-      "date": "2026-12-03T00:00:00",
-      "desc": "回归RTS系列根源，深度策略战斗，战锤40K宇宙全新篇章。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxx.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2272360"
-      },
-      "popularity": 36,
-      "hypes": 36,
-      "rating": 90.0
-    },
-    {
       "id": 378225,
       "title": "武装者",
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -386,8 +361,31 @@
         "ps": "https://store.playstation.com/en-us/concept/10017555",
         "sw2": "https://www.nintendo.com"
       },
-      "popularity": 34,
-      "hypes": 34,
+      "popularity": 35,
+      "hypes": 35,
+      "rating": null
+    },
+    {
+      "id": 408719,
+      "title": "Metroid Ravenous",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "sw2"
+      ],
+      "tags": [
+        "Shooter",
+        "Platform"
+      ],
+      "retro": false,
+      "date": "2027-01-28T00:00:00",
+      "desc": "It’s eat or be eaten! Take control of Samus Aran, a renowned bounty hunter ambushed by unk",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvge.jpg",
+      "store": {
+        "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
+      },
+      "popularity": 32,
+      "hypes": 32,
       "rating": null
     },
     {
@@ -409,29 +407,6 @@
       "store": {
         "pc": "https://store.steampowered.com/app/1637460",
         "ps": "https://store.playstation.com/en-gb/concept/10005291"
-      },
-      "popularity": 33,
-      "hypes": 33,
-      "rating": null
-    },
-    {
-      "id": 408719,
-      "title": "Metroid Ravenous",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "sw2"
-      ],
-      "tags": [
-        "Shooter",
-        "Platform"
-      ],
-      "retro": false,
-      "date": "2027-01-28T00:00:00",
-      "desc": "It’s eat or be eaten! Take control of Samus Aran, a renowned bounty hunter ambushed by unk",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvge.jpg",
-      "store": {
-        "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
       },
       "popularity": 32,
       "hypes": 32,
@@ -491,10 +466,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
-        "ps",
-        "sw2"
+        "sw2",
+        "sw",
+        "ps"
       ],
       "tags": [
         "Adventure",
@@ -512,6 +487,31 @@
       },
       "popularity": 27,
       "hypes": 27,
+      "rating": null
+    },
+    {
+      "id": 370095,
+      "title": "Petit Planet",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "pc",
+        "sw2"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Simulator"
+      ],
+      "retro": false,
+      "date": "2026-12-04T00:00:00",
+      "desc": "Petit Planet is HoYoverse's brand-new cosmic life sim that's free-to-play and cross-platfo",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coak1r.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com",
+        "sw2": "https://www.nintendo.com"
+      },
+      "popularity": 26,
+      "hypes": 26,
       "rating": null
     }
   ]
