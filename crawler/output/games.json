@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:31:05.586751",
+  "generated_at": "2026-12-03T14:49:39.555158",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 143,
-      "hypes": 143,
+      "popularity": 144,
+      "hypes": 144,
       "rating": null
     },
     {
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -139,8 +139,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 105,
-      "hypes": 105,
+      "popularity": 106,
+      "hypes": 106,
       "rating": null
     },
     {
@@ -181,8 +181,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10011107",
         "sw2": "https://www.nintendo.com"
       },
-      "popularity": 75,
-      "hypes": 75,
+      "popularity": 76,
+      "hypes": 76,
       "rating": null
     },
     {
@@ -191,9 +191,9 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "sw",
         "pc",
         "sw2",
-        "sw",
         "ps"
       ],
       "tags": [
@@ -237,33 +237,6 @@
       "rating": null
     },
     {
-      "id": 404044,
-      "title": "雷曼：传奇 重制版",
-      "title_en": "Rayman Legends Retold",
-      "cat": "new",
-      "plats": [
-        "pc",
-        "sw2",
-        "ps"
-      ],
-      "tags": [
-        "Platform",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-03T00:00:00",
-      "desc": "经典平台游戏大胆重制，全新画面、关卡与操作体验。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc5tb.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/4084710",
-        "ps": "https://store.playstation.com/en-us/concept/10017364/",
-        "sw2": "https://www.nintendo.com/us/store/products/rayman-legends-retold-switch-2/"
-      },
-      "popularity": 64,
-      "hypes": 64,
-      "rating": null
-    },
-    {
       "id": 372154,
       "title": "战争时刻",
       "title_en": "Bellum",
@@ -287,37 +260,14 @@
       "rating": null
     },
     {
-      "id": 361859,
-      "title": "战锤40K：战争黎明 IV",
-      "title_en": "Warhammer 40,000: Dawn of War IV",
-      "cat": "new",
-      "plats": [
-        "pc"
-      ],
-      "tags": [
-        "Real Time Strategy (RTS)",
-        "Simulator"
-      ],
-      "retro": false,
-      "date": "2026-12-03T00:00:00",
-      "desc": "回归RTS系列根源，深度策略战斗，战锤40K宇宙全新篇章。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxx.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2272360"
-      },
-      "popularity": 38,
-      "hypes": 38,
-      "rating": 90.0
-    },
-    {
       "id": 236665,
       "title": "雷顿教授与蒸汽新世界",
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
+        "sw",
         "pc",
         "sw2",
-        "sw",
         "ps"
       ],
       "tags": [
@@ -394,8 +344,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure"
@@ -418,8 +368,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -466,9 +416,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw",
         "pc",
         "sw2",
-        "sw",
         "ps"
       ],
       "tags": [
@@ -512,6 +462,58 @@
       },
       "popularity": 26,
       "hypes": 26,
+      "rating": null
+    },
+    {
+      "id": 336164,
+      "title": "Dark Mass",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Simulator",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2026-12-31T00:00:00",
+      "desc": "Dark Mass is a fully underwater horror game. Explore the ruins of a sunken manor and flee ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9k1k.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/1879940/Dark_Mass/",
+        "ps": "https://store.playstation.com/en-us/concept/10014462"
+      },
+      "popularity": 24,
+      "hypes": 24,
+      "rating": null
+    },
+    {
+      "id": 152268,
+      "title": "SacriFire",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "sw",
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2026-12-31T00:00:00",
+      "desc": "A modern JRPG-inspired game with a unique battle system, rich story, fantastic visuals and",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc0wz.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/1661330",
+        "ps": "https://store.playstation.com",
+        "sw": "https://www.nintendo.com"
+      },
+      "popularity": 23,
+      "hypes": 23,
       "rating": null
     }
   ]
