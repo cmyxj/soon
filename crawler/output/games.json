@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:49:39.555158",
+  "generated_at": "2026-12-04T13:16:14.169742",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 449,
-      "hypes": 449,
+      "popularity": 450,
+      "hypes": 450,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -191,10 +191,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "sw",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -265,10 +265,10 @@
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
-        "sw",
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "sw",
+        "pc"
       ],
       "tags": [
         "Puzzle",
@@ -294,9 +294,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -333,6 +333,33 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvge.jpg",
       "store": {
         "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
+      },
+      "popularity": 32,
+      "hypes": 32,
+      "rating": null
+    },
+    {
+      "id": 405070,
+      "title": "Wo Long 2: Wings of Ember",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "sw2",
+        "pc"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-04T00:00:00",
+      "desc": "Born from war's flames, a Phoenix ascends. In this dark fantasy Three Kingdoms action RPG ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocjkb.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/4507990",
+        "ps": "https://store.playstation.com/en-us/concept/10017860/",
+        "sw2": "https://www.nintendo.com"
       },
       "popularity": 32,
       "hypes": 32,
@@ -416,10 +443,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "sw",
+        "pc"
       ],
       "tags": [
         "Adventure",
@@ -437,31 +464,6 @@
       },
       "popularity": 27,
       "hypes": 27,
-      "rating": null
-    },
-    {
-      "id": 370095,
-      "title": "Petit Planet",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc",
-        "sw2"
-      ],
-      "tags": [
-        "Role-playing (RPG)",
-        "Simulator"
-      ],
-      "retro": false,
-      "date": "2026-12-04T00:00:00",
-      "desc": "Petit Planet is HoYoverse's brand-new cosmic life sim that's free-to-play and cross-platfo",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coak1r.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com",
-        "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 26,
-      "hypes": 26,
       "rating": null
     },
     {
@@ -495,8 +497,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "ps",
+        "sw",
         "pc"
       ],
       "tags": [
