@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T15:53:49.547842",
+  "generated_at": "2026-12-04T13:33:19.703400",
   "free": [
     {
-      "title": "Bread and Fred",
+      "title": "Strange Antiquities",
       "platform": "epic",
       "st": "avail",
-      "start": "2026-11-26T16:00:00",
-      "end": "2026-12-03T16:00:00",
-      "url": "https://store.epicgames.com/zh-CN/p/3435439bd89847608f5299fb297d1466",
+      "start": "2026-12-03T16:00:00",
+      "end": "2026-12-10T16:00:00",
+      "url": "https://store.epicgames.com/zh-CN/p/e87a7fa33e704dedb97a9927f0750857",
       "note": "Epic 每周免费",
-      "cover": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg"
+      "cover": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png"
     }
   ]
 }
