@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:39:39.079615",
+  "generated_at": "2026-12-08T23:22:13.417443",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 144,
-      "hypes": 144,
+      "popularity": 146,
+      "hypes": 146,
       "rating": null
     },
     {
@@ -149,13 +149,13 @@
       "retro": false,
       "date": "2027-01-15T00:00:00",
       "desc": "扮演反混沌指挥部(A.C.D.)的精英干员，在近未来都市中执行任务。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocrlo.jpg",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codw7e.jpg",
       "store": {
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 106,
-      "hypes": 106,
+      "popularity": 107,
+      "hypes": 107,
       "rating": null
     },
     {
@@ -191,8 +191,8 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
         "sw",
+        "sw2",
         "ps",
         "pc"
       ],
@@ -265,8 +265,8 @@
       "title_en": "Professor Layton and the New World of Steam",
       "cat": "new",
       "plats": [
-        "sw2",
         "sw",
+        "sw2",
         "ps",
         "pc"
       ],
@@ -468,8 +468,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "sw",
+        "sw2",
         "ps",
         "pc"
       ],
