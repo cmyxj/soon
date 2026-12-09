@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:22:13.417443",
+  "generated_at": "2026-12-09T10:39:22.432402",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -139,8 +139,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -192,9 +192,9 @@
       "cat": "new",
       "plats": [
         "sw",
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -237,6 +237,33 @@
       "rating": null
     },
     {
+      "id": 251059,
+      "title": "Grave Seasons",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "sw",
+        "pc",
+        "ps"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Simulator"
+      ],
+      "retro": false,
+      "date": "2027-03-09T00:00:00",
+      "desc": "Grave Seasons is a supernatural murder-mystery farming simulator. Play as the new farmer i",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobtwq.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/3255110/",
+        "ps": "https://store.playstation.com/en-us/concept/10014259",
+        "sw": "https://www.nintendo.com"
+      },
+      "popularity": 52,
+      "hypes": 52,
+      "rating": null
+    },
+    {
       "id": 372154,
       "title": "战争时刻",
       "title_en": "Bellum",
@@ -266,9 +293,9 @@
       "cat": "new",
       "plats": [
         "sw",
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Puzzle",
@@ -294,9 +321,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -344,9 +371,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -371,8 +398,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Adventure"
@@ -395,8 +422,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -443,8 +470,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -469,9 +496,9 @@
       "cat": "new",
       "plats": [
         "sw",
+        "pc",
         "sw2",
-        "ps",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Adventure",
@@ -489,31 +516,6 @@
       },
       "popularity": 28,
       "hypes": 28,
-      "rating": null
-    },
-    {
-      "id": 336164,
-      "title": "Dark Mass",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "ps",
-        "pc"
-      ],
-      "tags": [
-        "Simulator",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-31T00:00:00",
-      "desc": "Dark Mass is a fully underwater horror game. Explore the ruins of a sunken manor and flee ",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9k1k.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/1879940/Dark_Mass/",
-        "ps": "https://store.playstation.com/en-us/concept/10014462"
-      },
-      "popularity": 24,
-      "hypes": 24,
       "rating": null
     }
   ]
