@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:39:22.432402",
+  "generated_at": "2026-12-10T02:42:53.679345",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 451,
-      "hypes": 451,
+      "popularity": 452,
+      "hypes": 452,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 167,
-      "hypes": 167,
+      "popularity": 169,
+      "hypes": 169,
       "rating": null
     },
     {
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 121,
-      "hypes": 121,
+      "popularity": 122,
+      "hypes": 122,
       "rating": null
     },
     {
@@ -139,8 +139,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 107,
-      "hypes": 107,
+      "popularity": 109,
+      "hypes": 109,
       "rating": null
     },
     {
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -192,9 +192,9 @@
       "cat": "new",
       "plats": [
         "sw",
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -243,8 +243,8 @@
       "cat": "new",
       "plats": [
         "sw",
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -287,43 +287,14 @@
       "rating": null
     },
     {
-      "id": 236665,
-      "title": "雷顿教授与蒸汽新世界",
-      "title_en": "Professor Layton and the New World of Steam",
-      "cat": "new",
-      "plats": [
-        "sw",
-        "pc",
-        "sw2",
-        "ps"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-10T00:00:00",
-      "desc": "雷顿教授归来，在蒸汽朋克世界中解开全新谜题。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codgg1.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/3384600",
-        "ps": "https://store.playstation.com/en-us/product/JP0720-PPSA37037_00-LAYTONGAME000000",
-        "sw": "https://www.nintendo.com/us/store/products/professor-layton-and-the-new-world-of-steam-switch/",
-        "sw2": "https://www.nintendo.com/us/store/products/professor-layton-and-the-new-world-of-steam-switch/"
-      },
-      "popularity": 37,
-      "hypes": 37,
-      "rating": null
-    },
-    {
       "id": 378225,
       "title": "武装者",
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -371,9 +342,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -398,8 +369,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure"
@@ -422,8 +393,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -470,8 +441,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -496,9 +467,9 @@
       "cat": "new",
       "plats": [
         "sw",
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure",
@@ -516,6 +487,31 @@
       },
       "popularity": 28,
       "hypes": 28,
+      "rating": null
+    },
+    {
+      "id": 336164,
+      "title": "Dark Mass",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Simulator",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2026-12-31T00:00:00",
+      "desc": "Dark Mass is a fully underwater horror game. Explore the ruins of a sunken manor and flee ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9k1k.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/1879940/Dark_Mass/",
+        "ps": "https://store.playstation.com/en-us/concept/10014462"
+      },
+      "popularity": 24,
+      "hypes": 24,
       "rating": null
     }
   ]
