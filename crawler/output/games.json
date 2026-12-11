@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:42:53.679345",
+  "generated_at": "2026-12-11T05:36:58.599871",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 146,
-      "hypes": 146,
+      "popularity": 145,
+      "hypes": 145,
       "rating": null
     },
     {
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 109,
-      "hypes": 109,
+      "popularity": 110,
+      "hypes": 110,
       "rating": null
     },
     {
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -192,9 +192,9 @@
       "cat": "new",
       "plats": [
         "sw",
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -232,8 +232,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 67,
-      "hypes": 67,
+      "popularity": 68,
+      "hypes": 68,
       "rating": null
     },
     {
@@ -261,6 +261,30 @@
       },
       "popularity": 52,
       "hypes": 52,
+      "rating": null
+    },
+    {
+      "id": 403990,
+      "title": "Clutch",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Racing"
+      ],
+      "retro": false,
+      "date": "2027-03-08T00:00:00",
+      "desc": "Clutch is a cinematic, open-world, action-driving game from the team at Maverick Games - l",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocrqa.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/3061930",
+        "ps": "https://store.playstation.com/en-us/concept/10019480"
+      },
+      "popularity": 45,
+      "hypes": 45,
       "rating": null
     },
     {
@@ -292,9 +316,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -311,6 +335,30 @@
       },
       "popularity": 35,
       "hypes": 35,
+      "rating": null
+    },
+    {
+      "id": 381208,
+      "title": "坦克鼠",
+      "title_en": "TankRat",
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-01-15T00:00:00",
+      "desc": "垂死的世界，血肉被钢铁取代，腐败的虫群席卷一切。",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cob0ej.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/1637460",
+        "ps": "https://store.playstation.com/en-gb/concept/10005291"
+      },
+      "popularity": 33,
+      "hypes": 33,
       "rating": null
     },
     {
@@ -342,9 +390,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -358,30 +406,6 @@
         "pc": "https://store.steampowered.com/app/4507990",
         "ps": "https://store.playstation.com/en-us/concept/10017860/",
         "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 32,
-      "hypes": 32,
-      "rating": null
-    },
-    {
-      "id": 381208,
-      "title": "坦克鼠",
-      "title_en": "TankRat",
-      "cat": "new",
-      "plats": [
-        "ps",
-        "pc"
-      ],
-      "tags": [
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-01-15T00:00:00",
-      "desc": "垂死的世界，血肉被钢铁取代，腐败的虫群席卷一切。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cob0ej.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/1637460",
-        "ps": "https://store.playstation.com/en-gb/concept/10005291"
       },
       "popularity": 32,
       "hypes": 32,
@@ -467,9 +491,9 @@
       "cat": "new",
       "plats": [
         "sw",
-        "sw2",
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Adventure",
@@ -487,31 +511,6 @@
       },
       "popularity": 28,
       "hypes": 28,
-      "rating": null
-    },
-    {
-      "id": 336164,
-      "title": "Dark Mass",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "ps",
-        "pc"
-      ],
-      "tags": [
-        "Simulator",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-31T00:00:00",
-      "desc": "Dark Mass is a fully underwater horror game. Explore the ruins of a sunken manor and flee ",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9k1k.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/1879940/Dark_Mass/",
-        "ps": "https://store.playstation.com/en-us/concept/10014462"
-      },
-      "popularity": 24,
-      "hypes": 24,
       "rating": null
     }
   ]
