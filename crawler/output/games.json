@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:36:58.599871",
+  "generated_at": "2026-12-12T05:34:25.434697",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 452,
-      "hypes": 452,
+      "popularity": 453,
+      "hypes": 453,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 169,
-      "hypes": 169,
+      "popularity": 174,
+      "hypes": 174,
       "rating": null
     },
     {
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -74,13 +74,13 @@
       "retro": false,
       "date": "2026-12-14T00:00:00",
       "desc": "Silver Palace is an upcoming open‑world detective action‑adventure RPG developed by Silver",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocikv.jpg",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codxey.jpg",
       "store": {
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 145,
-      "hypes": 145,
+      "popularity": 149,
+      "hypes": 149,
       "rating": null
     },
     {
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 127,
-      "hypes": 127,
+      "popularity": 128,
+      "hypes": 128,
       "rating": null
     },
     {
@@ -114,8 +114,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 122,
-      "hypes": 122,
+      "popularity": 126,
+      "hypes": 126,
       "rating": null
     },
     {
@@ -139,8 +139,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -154,8 +154,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 110,
-      "hypes": 110,
+      "popularity": 111,
+      "hypes": 111,
       "rating": null
     },
     {
@@ -164,9 +164,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -191,10 +191,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "sw2",
         "sw",
-        "ps",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -232,8 +232,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 68,
-      "hypes": 68,
+      "popularity": 72,
+      "hypes": 72,
       "rating": null
     },
     {
@@ -243,8 +243,8 @@
       "cat": "new",
       "plats": [
         "sw",
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -269,8 +269,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Racing"
@@ -283,8 +283,8 @@
         "pc": "https://store.steampowered.com/app/3061930",
         "ps": "https://store.playstation.com/en-us/concept/10019480"
       },
-      "popularity": 45,
-      "hypes": 45,
+      "popularity": 47,
+      "hypes": 47,
       "rating": null
     },
     {
@@ -316,9 +316,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -343,8 +343,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Adventure"
@@ -357,8 +357,8 @@
         "pc": "https://store.steampowered.com/app/1637460",
         "ps": "https://store.playstation.com/en-gb/concept/10005291"
       },
-      "popularity": 33,
-      "hypes": 33,
+      "popularity": 34,
+      "hypes": 34,
       "rating": null
     },
     {
@@ -390,9 +390,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -417,8 +417,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -465,8 +465,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -490,10 +490,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "sw",
-        "ps",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Adventure",
