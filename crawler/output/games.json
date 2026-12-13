@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:34:25.434697",
+  "generated_at": "2026-12-13T04:08:55.769214",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com",
         "ps": "https://store.playstation.com/en-us/concept/10015692"
       },
-      "popularity": 149,
-      "hypes": 149,
+      "popularity": 151,
+      "hypes": 151,
       "rating": null
     },
     {
@@ -191,8 +191,8 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
         "sw",
+        "sw2",
         "pc",
         "ps"
       ],
@@ -232,8 +232,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 72,
-      "hypes": 72,
+      "popularity": 73,
+      "hypes": 73,
       "rating": null
     },
     {
@@ -490,8 +490,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "sw",
+        "sw2",
         "pc",
         "ps"
       ],
