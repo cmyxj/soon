@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T04:08:55.769214",
+  "generated_at": "2026-12-14T03:33:58.598504",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
-  "big_count": 5,
-  "normal_count": 15,
+  "big_count": 4,
+  "normal_count": 16,
   "games": [
     {
       "id": 92550,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 453,
-      "hypes": 453,
+      "popularity": 455,
+      "hypes": 455,
       "rating": null
     },
     {
@@ -54,33 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 174,
-      "hypes": 174,
-      "rating": null
-    },
-    {
-      "id": 343335,
-      "title": "Silver Palace",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2026-12-14T00:00:00",
-      "desc": "Silver Palace is an upcoming open‑world detective action‑adventure RPG developed by Silver",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codxey.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com",
-        "ps": "https://store.playstation.com/en-us/concept/10015692"
-      },
-      "popularity": 151,
-      "hypes": 151,
+      "popularity": 176,
+      "hypes": 176,
       "rating": null
     },
     {
@@ -129,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 126,
-      "hypes": 126,
+      "popularity": 127,
+      "hypes": 127,
       "rating": null
     },
     {
@@ -154,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 111,
-      "hypes": 111,
+      "popularity": 110,
+      "hypes": 110,
       "rating": null
     },
     {
@@ -186,15 +161,37 @@
       "rating": null
     },
     {
+      "id": 404058,
+      "title": "Until Dawn 2",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps"
+      ],
+      "tags": [
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-01-28T00:00:00",
+      "desc": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next vi",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvjf.jpg",
+      "store": {
+        "ps": "https://store.playstation.com/en-us/concept/10004067"
+      },
+      "popularity": 74,
+      "hypes": 74,
+      "rating": null
+    },
+    {
       "id": 67195,
       "title": "女巫学院",
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
         "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -215,36 +212,14 @@
       "rating": null
     },
     {
-      "id": 404058,
-      "title": "Until Dawn 2",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "ps"
-      ],
-      "tags": [
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-01-28T00:00:00",
-      "desc": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next vi",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvjf.jpg",
-      "store": {
-        "ps": "https://store.playstation.com/en-us/concept/10004067"
-      },
-      "popularity": 73,
-      "hypes": 73,
-      "rating": null
-    },
-    {
       "id": 251059,
       "title": "Grave Seasons",
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
-        "ps"
+        "ps",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -283,8 +258,8 @@
         "pc": "https://store.steampowered.com/app/3061930",
         "ps": "https://store.playstation.com/en-us/concept/10019480"
       },
-      "popularity": 47,
-      "hypes": 47,
+      "popularity": 48,
+      "hypes": 48,
       "rating": null
     },
     {
@@ -490,10 +465,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw"
       ],
       "tags": [
         "Adventure",
@@ -511,6 +486,29 @@
       },
       "popularity": 28,
       "hypes": 28,
+      "rating": null
+    },
+    {
+      "id": 124209,
+      "title": "Shadow of the Road",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "pc"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "retro": false,
+      "date": "2027-03-10T00:00:00",
+      "desc": "Shadow of the Road is a story-driven, turn-based RPG where feudal Japan meets magic and ma",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9wp1.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/1173980"
+      },
+      "popularity": 22,
+      "hypes": 22,
       "rating": null
     }
   ]
