@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:33:58.598504",
+  "generated_at": "2026-12-15T09:51:58.283354",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,33 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 176,
-      "hypes": 176,
+      "popularity": 178,
+      "hypes": 178,
+      "rating": null
+    },
+    {
+      "id": 398225,
+      "title": "Metro 2039",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Shooter",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-02-04T00:00:00",
+      "desc": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into th",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobxor.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2590240/",
+        "ps": "https://store.playstation.com/en-us/concept/10009337"
+      },
+      "popularity": 129,
+      "hypes": 129,
       "rating": null
     },
     {
@@ -64,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -84,38 +109,13 @@
       "rating": null
     },
     {
-      "id": 398225,
-      "title": "Metro 2039",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Shooter",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-02-04T00:00:00",
-      "desc": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into th",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobxor.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2590240/",
-        "ps": "https://store.playstation.com/en-us/concept/10009337"
-      },
-      "popularity": 127,
-      "hypes": 127,
-      "rating": null
-    },
-    {
       "id": 262712,
       "title": "安塔",
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -178,8 +178,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 74,
-      "hypes": 74,
+      "popularity": 75,
+      "hypes": 75,
       "rating": null
     },
     {
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
-        "pc",
         "ps",
-        "sw"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -217,8 +217,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw"
       ],
       "tags": [
@@ -244,8 +244,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Racing"
@@ -291,9 +291,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -318,8 +318,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure"
@@ -365,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,8 +392,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -440,8 +440,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -465,10 +465,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
-        "pc",
         "ps",
-        "sw"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Adventure",
