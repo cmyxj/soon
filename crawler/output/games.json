@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:45:28.020243",
+  "generated_at": "2026-12-16T20:55:15.663950",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 456,
-      "hypes": 456,
+      "popularity": 458,
+      "hypes": 458,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "sw2",
         "sw",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -263,37 +263,14 @@
       "rating": null
     },
     {
-      "id": 372154,
-      "title": "战争时刻",
-      "title_en": "Bellum",
-      "cat": "new",
-      "plats": [
-        "pc"
-      ],
-      "tags": [
-        "Shooter",
-        "Strategy"
-      ],
-      "retro": false,
-      "date": "2026-12-31T00:00:00",
-      "desc": "排级战术射击游戏的进化，真实战场体验。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coan5y.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com"
-      },
-      "popularity": 42,
-      "hypes": 42,
-      "rating": null
-    },
-    {
       "id": 378225,
       "title": "武装者",
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
+        "sw2",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -365,9 +342,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,9 +369,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -408,29 +385,6 @@
         "pc": "https://store.steampowered.com/app/3710600",
         "ps": "https://store.playstation.com/en-us/concept/10014065",
         "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 30,
-      "hypes": 30,
-      "rating": null
-    },
-    {
-      "id": 322835,
-      "title": "Haunted by Femboy",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc"
-      ],
-      "tags": [
-        "Simulator",
-        "Visual Novel"
-      ],
-      "retro": false,
-      "date": "2026-12-31T00:00:00",
-      "desc": "In this choice-based NSFW visual novel after inheriting a strange house from your parents,",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa6o1.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/3257270/Haunted_by_Femboy/"
       },
       "popularity": 30,
       "hypes": 30,
@@ -467,10 +421,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "sw",
         "ps",
-        "pc",
-        "sw2"
+        "pc"
       ],
       "tags": [
         "Adventure",
@@ -511,6 +465,54 @@
       },
       "popularity": 22,
       "hypes": 22,
+      "rating": null
+    },
+    {
+      "id": 361840,
+      "title": "Road Kings",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Simulator",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-11T00:00:00",
+      "desc": "Drive a 40-ton semi hauling cargo across the coastal plains of the American South, managin",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxo.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2141130/",
+        "ps": "https://store.playstation.com/en-us/concept/10011951"
+      },
+      "popularity": 21,
+      "hypes": 21,
+      "rating": null
+    },
+    {
+      "id": 417186,
+      "title": "Kirby and the World Beyond",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "sw2"
+      ],
+      "tags": [
+        "Platform",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-04T00:00:00",
+      "desc": "Get ready to freely explore the World Beyond using Copy Abilities in Kirby and the World B",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codtn3.jpg",
+      "store": {
+        "sw2": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+      },
+      "popularity": 18,
+      "hypes": 18,
       "rating": null
     }
   ]
