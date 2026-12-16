@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:51:58.283354",
+  "generated_at": "2026-12-16T05:45:28.020243",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 455,
-      "hypes": 455,
+      "popularity": 456,
+      "hypes": 456,
       "rating": null
     },
     {
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 129,
-      "hypes": 129,
+      "popularity": 130,
+      "hypes": 130,
       "rating": null
     },
     {
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 128,
-      "hypes": 128,
+      "popularity": 129,
+      "hypes": 129,
       "rating": null
     },
     {
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 110,
-      "hypes": 110,
+      "popularity": 112,
+      "hypes": 112,
       "rating": null
     },
     {
@@ -188,9 +188,9 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "sw",
         "ps",
         "pc",
-        "sw",
         "sw2"
       ],
       "tags": [
@@ -217,9 +217,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw",
         "ps",
-        "pc",
-        "sw"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -393,7 +393,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -405,7 +406,8 @@
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa03o.jpg",
       "store": {
         "pc": "https://store.steampowered.com/app/3710600",
-        "ps": "https://store.playstation.com/en-us/concept/10014065"
+        "ps": "https://store.playstation.com/en-us/concept/10014065",
+        "sw2": "https://www.nintendo.com"
       },
       "popularity": 30,
       "hypes": 30,
@@ -465,9 +467,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw",
         "ps",
         "pc",
-        "sw",
         "sw2"
       ],
       "tags": [
