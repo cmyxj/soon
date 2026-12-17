@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:20:01.332718",
+  "generated_at": "2026-12-17T17:49:01.074786",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 178,
-      "hypes": 178,
+      "popularity": 179,
+      "hypes": 179,
       "rating": null
     },
     {
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 129,
-      "hypes": 129,
+      "popularity": 130,
+      "hypes": 130,
       "rating": null
     },
     {
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "pc",
-        "sw2",
+        "sw",
         "ps",
-        "sw"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -217,9 +217,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "sw",
         "ps",
-        "sw"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -244,8 +244,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Racing"
@@ -268,9 +268,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -295,8 +295,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure"
@@ -342,9 +342,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -369,9 +369,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw2",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -396,8 +396,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -421,10 +421,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "sw2",
+        "sw",
         "ps",
-        "sw"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Adventure",
@@ -473,8 +473,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Simulator",
