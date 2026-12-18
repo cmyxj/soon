@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:49:01.074786",
+  "generated_at": "2026-12-18T04:46:11.915644",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 130,
-      "hypes": 130,
+      "popularity": 132,
+      "hypes": 132,
       "rating": null
     },
     {
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 112,
-      "hypes": 112,
+      "popularity": 113,
+      "hypes": 113,
       "rating": null
     },
     {
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -189,9 +189,9 @@
       "cat": "new",
       "plats": [
         "sw",
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -212,14 +212,34 @@
       "rating": null
     },
     {
+      "id": 338104,
+      "title": "黄昏血族",
+      "title_en": "The Duskbloods",
+      "cat": "new",
+      "plats": [
+        "sw2"
+      ],
+      "tags": [],
+      "retro": false,
+      "date": "2027-03-18T00:00:00",
+      "desc": "在线多人PvPvE游戏，玩家在残酷的世界中争夺霸权。",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codxdu.jpg",
+      "store": {
+        "sw2": "https://www.nintendo.com/us/store/products/the-duskbloods-switch-2/"
+      },
+      "popularity": 72,
+      "hypes": 72,
+      "rating": null
+    },
+    {
       "id": 251059,
       "title": "Grave Seasons",
       "title_en": null,
       "cat": "new",
       "plats": [
         "sw",
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -244,8 +264,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Racing"
@@ -268,9 +288,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -295,8 +315,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Adventure"
@@ -342,9 +362,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -369,9 +389,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -396,8 +416,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -422,9 +442,9 @@
       "cat": "new",
       "plats": [
         "sw",
+        "pc",
         "ps",
-        "sw2",
-        "pc"
+        "sw2"
       ],
       "tags": [
         "Adventure",
@@ -473,8 +493,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Simulator",
@@ -490,29 +510,6 @@
       },
       "popularity": 21,
       "hypes": 21,
-      "rating": null
-    },
-    {
-      "id": 417186,
-      "title": "Kirby and the World Beyond",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "sw2"
-      ],
-      "tags": [
-        "Platform",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-03-04T00:00:00",
-      "desc": "Get ready to freely explore the World Beyond using Copy Abilities in Kirby and the World B",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codtn3.jpg",
-      "store": {
-        "sw2": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
-      },
-      "popularity": 18,
-      "hypes": 18,
       "rating": null
     }
   ]
