@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:38:05.849652",
+  "generated_at": "2026-12-19T16:48:13.834705",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 459,
-      "hypes": 459,
+      "popularity": 460,
+      "hypes": 460,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 180,
-      "hypes": 180,
+      "popularity": 181,
+      "hypes": 181,
       "rating": null
     },
     {
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -178,8 +178,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 75,
-      "hypes": 75,
+      "popularity": 76,
+      "hypes": 76,
       "rating": null
     },
     {
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
         "sw",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -237,8 +237,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -288,9 +288,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -362,9 +362,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -389,9 +389,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -441,10 +441,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
         "sw",
-        "sw2"
+        "sw2",
+        "ps"
       ],
       "tags": [
         "Adventure",
