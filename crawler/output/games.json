@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:48:13.834705",
+  "generated_at": "2026-12-20T04:26:52.449657",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 460,
-      "hypes": 460,
+      "popularity": 461,
+      "hypes": 461,
       "rating": null
     },
     {
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 133,
-      "hypes": 133,
+      "popularity": 135,
+      "hypes": 135,
       "rating": null
     },
     {
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 132,
-      "hypes": 132,
+      "popularity": 134,
+      "hypes": 134,
       "rating": null
     },
     {
@@ -189,8 +189,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw",
         "sw2",
+        "sw",
         "ps"
       ],
       "tags": [
@@ -237,8 +237,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
+        "sw",
         "ps"
       ],
       "tags": [
@@ -442,8 +442,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw",
         "sw2",
+        "sw",
         "ps"
       ],
       "tags": [
