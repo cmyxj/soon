@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:26:52.449657",
+  "generated_at": "2026-12-20T17:03:42.635823",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -310,6 +310,29 @@
       "rating": null
     },
     {
+      "id": 408719,
+      "title": "Metroid Ravenous",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "sw2"
+      ],
+      "tags": [
+        "Shooter",
+        "Platform"
+      ],
+      "retro": false,
+      "date": "2027-01-28T00:00:00",
+      "desc": "It’s eat or be eaten! Take control of Samus Aran, a renowned bounty hunter ambushed by unk",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvge.jpg",
+      "store": {
+        "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
+      },
+      "popularity": 34,
+      "hypes": 34,
+      "rating": null
+    },
+    {
       "id": 381208,
       "title": "坦克鼠",
       "title_en": "TankRat",
@@ -331,29 +354,6 @@
       },
       "popularity": 34,
       "hypes": 34,
-      "rating": null
-    },
-    {
-      "id": 408719,
-      "title": "Metroid Ravenous",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "sw2"
-      ],
-      "tags": [
-        "Shooter",
-        "Platform"
-      ],
-      "retro": false,
-      "date": "2027-01-28T00:00:00",
-      "desc": "It’s eat or be eaten! Take control of Samus Aran, a renowned bounty hunter ambushed by unk",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvge.jpg",
-      "store": {
-        "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
-      },
-      "popularity": 33,
-      "hypes": 33,
       "rating": null
     },
     {
