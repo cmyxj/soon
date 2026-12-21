@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:52:50.323997",
+  "generated_at": "2026-12-21T20:56:50.002110",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 462,
-      "hypes": 462,
+      "popularity": 463,
+      "hypes": 463,
       "rating": null
     },
     {
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -238,8 +238,8 @@
       "cat": "new",
       "plats": [
         "sw",
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -264,8 +264,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Racing"
@@ -338,8 +338,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Adventure"
@@ -416,8 +416,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -465,6 +465,31 @@
       "rating": null
     },
     {
+      "id": 361840,
+      "title": "Road Kings",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Simulator",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-11T00:00:00",
+      "desc": "Drive a 40-ton semi hauling cargo across the coastal plains of the American South, managin",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxo.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2141130/",
+        "ps": "https://store.playstation.com/en-us/concept/10011951"
+      },
+      "popularity": 22,
+      "hypes": 22,
+      "rating": null
+    },
+    {
       "id": 124209,
       "title": "Shadow of the Road",
       "title_en": null,
@@ -485,30 +510,6 @@
       },
       "popularity": 22,
       "hypes": 22,
-      "rating": null
-    },
-    {
-      "id": 434476,
-      "title": "Resident Evil Requiem: Echoes of Spencer",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "sw2",
-        "pc",
-        "ps"
-      ],
-      "tags": [],
-      "retro": false,
-      "date": "2027-03-19T00:00:00",
-      "desc": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing ",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codxs5.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com",
-        "ps": "https://store.playstation.com",
-        "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 21,
-      "hypes": 21,
       "rating": null
     }
   ]
