@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:03:42.635823",
+  "generated_at": "2026-12-21T04:52:50.323997",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 461,
-      "hypes": 461,
+      "popularity": 462,
+      "hypes": 462,
       "rating": null
     },
     {
@@ -37,8 +37,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 181,
-      "hypes": 181,
+      "popularity": 182,
+      "hypes": 182,
       "rating": null
     },
     {
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 135,
-      "hypes": 135,
+      "popularity": 136,
+      "hypes": 136,
       "rating": null
     },
     {
@@ -134,13 +134,35 @@
       "rating": null
     },
     {
+      "id": 404058,
+      "title": "Until Dawn 2",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps"
+      ],
+      "tags": [
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-01-28T00:00:00",
+      "desc": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next vi",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvjf.jpg",
+      "store": {
+        "ps": "https://store.playstation.com/en-us/concept/10004067"
+      },
+      "popularity": 77,
+      "hypes": 77,
+      "rating": null
+    },
+    {
       "id": 348210,
       "title": "Persona 4 Revival",
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -161,36 +183,14 @@
       "rating": null
     },
     {
-      "id": 404058,
-      "title": "Until Dawn 2",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "ps"
-      ],
-      "tags": [
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-01-28T00:00:00",
-      "desc": "Ready to die for likes? Join a team of ambitious ghost hunters as they chase their next vi",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvjf.jpg",
-      "store": {
-        "ps": "https://store.playstation.com/en-us/concept/10004067"
-      },
-      "popularity": 76,
-      "hypes": 76,
-      "rating": null
-    },
-    {
       "id": 67195,
       "title": "女巫学院",
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "pc",
-        "sw2",
         "sw",
+        "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -204,11 +204,11 @@
       "store": {
         "pc": "https://store.steampowered.com/app/1846700",
         "ps": "https://store.playstation.com/en-us/concept/10016633",
-        "sw": "https://www.nintendo.com",
-        "sw2": "https://www.nintendo.com"
+        "sw": "https://www.nintendo.com/us/store/products/witchbrook-switch/",
+        "sw2": "https://www.nintendo.com/us/store/products/witchbrook-switch/"
       },
-      "popularity": 74,
-      "hypes": 74,
+      "popularity": 75,
+      "hypes": 75,
       "rating": null
     },
     {
@@ -237,8 +237,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -254,8 +254,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014259",
         "sw": "https://www.nintendo.com"
       },
-      "popularity": 52,
-      "hypes": 52,
+      "popularity": 53,
+      "hypes": 53,
       "rating": null
     },
     {
@@ -288,8 +288,8 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -362,8 +362,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -389,8 +389,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -406,8 +406,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014065",
         "sw2": "https://www.nintendo.com"
       },
-      "popularity": 30,
-      "hypes": 30,
+      "popularity": 31,
+      "hypes": 31,
       "rating": null
     },
     {
@@ -441,9 +441,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "sw2",
         "sw",
+        "sw2",
+        "pc",
         "ps"
       ],
       "tags": [
@@ -457,8 +457,8 @@
       "store": {
         "pc": "https://store.steampowered.com/app/3751230/",
         "ps": "https://store.playstation.com/en-us/concept/10016381",
-        "sw": "https://www.nintendo.com",
-        "sw2": "https://www.nintendo.com"
+        "sw": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/",
+        "sw2": "https://www.nintendo.com/us/store/products/danganronpa-2x2-switch/"
       },
       "popularity": 28,
       "hypes": 28,
@@ -488,25 +488,24 @@
       "rating": null
     },
     {
-      "id": 361840,
-      "title": "Road Kings",
+      "id": 434476,
+      "title": "Resident Evil Requiem: Echoes of Spencer",
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw2",
         "pc",
         "ps"
       ],
-      "tags": [
-        "Simulator",
-        "Adventure"
-      ],
+      "tags": [],
       "retro": false,
-      "date": "2027-03-11T00:00:00",
-      "desc": "Drive a 40-ton semi hauling cargo across the coastal plains of the American South, managin",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxo.jpg",
+      "date": "2027-03-19T00:00:00",
+      "desc": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/codxs5.jpg",
       "store": {
-        "pc": "https://store.steampowered.com/app/2141130/",
-        "ps": "https://store.playstation.com/en-us/concept/10011951"
+        "pc": "https://store.steampowered.com",
+        "ps": "https://store.playstation.com",
+        "sw2": "https://www.nintendo.com"
       },
       "popularity": 21,
       "hypes": 21,
