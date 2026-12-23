@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:58:59.212943",
+  "generated_at": "2026-12-23T05:31:08.411624",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
-        "pc",
+        "ps",
         "sw",
-        "ps"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -237,9 +237,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
+        "ps",
         "sw",
-        "ps"
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -264,8 +264,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Racing"
@@ -288,9 +288,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -338,10 +338,11 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
+        "Shooter",
         "Adventure"
       ],
       "retro": false,
@@ -362,9 +363,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -389,9 +390,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
+        "ps",
         "pc",
-        "ps"
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -416,8 +417,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -441,10 +442,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
-        "pc",
+        "ps",
         "sw",
-        "ps"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Adventure",
@@ -470,8 +471,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Simulator",
