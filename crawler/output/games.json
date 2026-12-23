@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:31:08.411624",
+  "generated_at": "2026-12-23T18:51:26.459999",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,8 +37,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
+        "ps",
         "sw2"
       ],
       "tags": [
@@ -64,8 +64,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -89,8 +89,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -161,8 +161,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
+        "ps",
         "sw2"
       ],
       "tags": [
@@ -188,9 +188,9 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
         "sw",
-        "pc",
         "sw2"
       ],
       "tags": [
@@ -237,9 +237,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
-        "sw",
-        "pc"
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -264,8 +264,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Racing"
@@ -288,8 +288,8 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
+        "ps",
         "sw2"
       ],
       "tags": [
@@ -338,8 +338,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -363,8 +363,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
+        "ps",
         "sw2"
       ],
       "tags": [
@@ -390,8 +390,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
         "pc",
+        "ps",
         "sw2"
       ],
       "tags": [
@@ -417,8 +417,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -442,9 +442,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "pc",
         "ps",
         "sw",
-        "pc",
         "sw2"
       ],
       "tags": [
@@ -471,8 +471,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Simulator",
