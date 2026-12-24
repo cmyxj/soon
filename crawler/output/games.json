@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:51:26.459999",
+  "generated_at": "2026-12-24T05:35:33.292033",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 134,
-      "hypes": 134,
+      "popularity": 135,
+      "hypes": 135,
       "rating": null
     },
     {
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 113,
-      "hypes": 113,
+      "popularity": 115,
+      "hypes": 115,
       "rating": null
     },
     {
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps",
         "sw",
-        "sw2"
+        "ps",
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -219,7 +219,9 @@
       "plats": [
         "sw2"
       ],
-      "tags": [],
+      "tags": [
+        "Role-playing (RPG)"
+      ],
       "retro": false,
       "date": "2027-03-18T00:00:00",
       "desc": "在线多人PvPvE游戏，玩家在残酷的世界中争夺霸权。",
@@ -237,9 +239,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
+        "sw",
         "pc",
-        "ps",
-        "sw"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -288,9 +290,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -363,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -390,9 +392,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -442,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps",
         "sw",
-        "sw2"
+        "ps",
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Adventure",
