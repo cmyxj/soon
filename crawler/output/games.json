@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:35:33.292033",
+  "generated_at": "2026-12-24T18:31:14.599937",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "sw",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -239,8 +239,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
+        "sw",
         "ps"
       ],
       "tags": [
@@ -290,9 +290,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -365,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,9 +392,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
-        "ps",
+        "pc",
         "sw2",
-        "pc"
+        "sw",
+        "ps"
       ],
       "tags": [
         "Adventure",
