@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:32:57.802799",
+  "generated_at": "2026-12-26T05:18:53.046281",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -56,31 +56,6 @@
       },
       "popularity": 182,
       "hypes": 182,
-      "rating": null
-    },
-    {
-      "id": 398225,
-      "title": "Metro 2039",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Shooter",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-02-04T00:00:00",
-      "desc": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into th",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobxor.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2590240/",
-        "ps": "https://store.playstation.com/en-us/concept/10009337"
-      },
-      "popularity": 136,
-      "hypes": 136,
       "rating": null
     },
     {
@@ -103,6 +78,31 @@
       "store": {
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
+      },
+      "popularity": 137,
+      "hypes": 137,
+      "rating": null
+    },
+    {
+      "id": 398225,
+      "title": "Metro 2039",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "pc",
+        "ps"
+      ],
+      "tags": [
+        "Shooter",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-02-04T00:00:00",
+      "desc": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into th",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobxor.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2590240/",
+        "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
       "popularity": 136,
       "hypes": 136,
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -239,9 +239,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "pc",
-        "ps"
+        "ps",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -290,9 +290,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -365,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,9 +392,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2",
+        "sw"
       ],
       "tags": [
         "Adventure",
