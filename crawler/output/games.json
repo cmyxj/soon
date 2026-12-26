@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:18:53.046281",
+  "generated_at": "2026-12-26T17:31:43.873089",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 465,
-      "hypes": 465,
+      "popularity": 466,
+      "hypes": 466,
       "rating": null
     },
     {
@@ -37,8 +37,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw2"
       ],
       "tags": [
@@ -64,8 +64,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Fighting",
@@ -89,8 +89,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -151,8 +151,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 77,
-      "hypes": 77,
+      "popularity": 78,
+      "hypes": 78,
       "rating": null
     },
     {
@@ -161,8 +161,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw2"
       ],
       "tags": [
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2",
-        "sw"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -239,8 +239,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw"
       ],
       "tags": [
@@ -266,8 +266,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Racing"
@@ -290,8 +290,8 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw2"
       ],
       "tags": [
@@ -340,8 +340,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -365,8 +365,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw2"
       ],
       "tags": [
@@ -392,8 +392,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
+        "pc",
         "sw2"
       ],
       "tags": [
@@ -419,8 +419,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Shooter",
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "ps",
-        "sw2",
-        "sw"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Adventure",
@@ -473,8 +473,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Simulator",
