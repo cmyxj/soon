@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:05:13.658352",
+  "generated_at": "2026-12-27T17:55:00.509468",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 466,
-      "hypes": 466,
+      "popularity": 467,
+      "hypes": 467,
       "rating": null
     },
     {
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 116,
-      "hypes": 116,
+      "popularity": 117,
+      "hypes": 117,
       "rating": null
     },
     {
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "sw",
-        "ps"
+        "ps",
+        "pc",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -240,8 +240,8 @@
       "cat": "new",
       "plats": [
         "pc",
-        "sw",
-        "ps"
+        "ps",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -285,33 +285,6 @@
       "rating": null
     },
     {
-      "id": 378225,
-      "title": "武装者",
-      "title_en": "Armatus",
-      "cat": "new",
-      "plats": [
-        "pc",
-        "sw2",
-        "ps"
-      ],
-      "tags": [
-        "Role-playing (RPG)",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-01-07T00:00:00",
-      "desc": "第三人称Roguelite射击游戏，在恶魔世界中战斗。",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coave0.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/3660710",
-        "ps": "https://store.playstation.com/en-us/concept/10017555",
-        "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 35,
-      "hypes": 35,
-      "rating": null
-    },
-    {
       "id": 408719,
       "title": "Metroid Ravenous",
       "title_en": null,
@@ -330,8 +303,35 @@
       "store": {
         "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
       },
-      "popularity": 34,
-      "hypes": 34,
+      "popularity": 35,
+      "hypes": 35,
+      "rating": null
+    },
+    {
+      "id": 378225,
+      "title": "武装者",
+      "title_en": "Armatus",
+      "cat": "new",
+      "plats": [
+        "sw2",
+        "ps",
+        "pc"
+      ],
+      "tags": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-01-07T00:00:00",
+      "desc": "第三人称Roguelite射击游戏，在恶魔世界中战斗。",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coave0.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/3660710",
+        "ps": "https://store.playstation.com/en-us/concept/10017555",
+        "sw2": "https://www.nintendo.com"
+      },
+      "popularity": 35,
+      "hypes": 35,
       "rating": null
     },
     {
@@ -365,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,9 +392,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "ps"
+        "ps",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "pc",
         "sw2",
-        "sw",
-        "ps"
+        "ps",
+        "pc",
+        "sw"
       ],
       "tags": [
         "Adventure",
