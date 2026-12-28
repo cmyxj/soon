@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:38:44.751224",
+  "generated_at": "2026-12-28T22:11:59.057157",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -12,8 +12,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Platform",
@@ -54,8 +54,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014491/",
         "sw2": "https://www.nintendo.com/us/store/products/tomb-raider-legacy-of-atlantis-switch-2/"
       },
-      "popularity": 182,
-      "hypes": 182,
+      "popularity": 183,
+      "hypes": 183,
       "rating": null
     },
     {
@@ -64,8 +64,8 @@
       "title_en": "Stranger Than Heaven",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Fighting",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 138,
-      "hypes": 138,
+      "popularity": 139,
+      "hypes": 139,
       "rating": null
     },
     {
@@ -89,8 +89,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -114,8 +114,8 @@
       "title_en": "Ananta",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -151,8 +151,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 78,
-      "hypes": 78,
+      "popularity": 79,
+      "hypes": 79,
       "rating": null
     },
     {
@@ -161,9 +161,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "ps",
-        "sw",
+        "sw2",
         "pc",
-        "sw2"
+        "sw",
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -239,9 +239,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw",
         "pc",
-        "sw"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -266,8 +266,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Racing"
@@ -313,9 +313,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -340,8 +340,8 @@
       "title_en": "TankRat",
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -365,9 +365,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -392,9 +392,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
+        "sw2",
         "pc",
-        "sw2"
+        "ps"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -419,8 +419,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Shooter",
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "sw",
+        "sw2",
         "pc",
-        "sw2"
+        "sw",
+        "ps"
       ],
       "tags": [
         "Adventure",
@@ -473,8 +473,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "ps",
-        "pc"
+        "pc",
+        "ps"
       ],
       "tags": [
         "Simulator",
