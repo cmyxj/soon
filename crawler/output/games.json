@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:38:36.048321",
+  "generated_at": "2026-12-29T19:46:51.907665",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -38,8 +38,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -162,8 +162,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -188,10 +188,10 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw",
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -239,9 +239,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "ps",
-        "pc"
+        "pc",
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -314,8 +314,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -366,8 +366,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -393,15 +393,15 @@
       "cat": "new",
       "plats": [
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
         "Strategy"
       ],
       "retro": false,
-      "date": "2027-01-28T00:00:00",
+      "date": "2027-02-25T00:00:00",
       "desc": "Become an acolyte of the Inquisition in this grim dark, party-based, story-driven cRPG. Le",
       "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa03o.jpg",
       "store": {
@@ -444,10 +444,10 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw",
         "ps",
-        "sw2",
-        "pc"
+        "pc",
+        "sw",
+        "sw2"
       ],
       "tags": [
         "Adventure",
@@ -465,6 +465,32 @@
       },
       "popularity": 28,
       "hypes": 28,
+      "rating": null
+    },
+    {
+      "id": 434476,
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "ps",
+        "pc",
+        "sw2"
+      ],
+      "tags": [
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-19T00:00:00",
+      "desc": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coe1cz.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/5857750/Resident_Evil_Requiem_Echoes_of_Spencer/",
+        "ps": "https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEMDLC0100",
+        "sw2": "https://www.nintendo.com"
+      },
+      "popularity": 22,
+      "hypes": 22,
       "rating": null
     },
     {
@@ -487,29 +513,6 @@
       "store": {
         "pc": "https://store.steampowered.com/app/2141130/",
         "ps": "https://store.playstation.com/en-us/concept/10011951"
-      },
-      "popularity": 22,
-      "hypes": 22,
-      "rating": null
-    },
-    {
-      "id": 124209,
-      "title": "Shadow of the Road",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc"
-      ],
-      "tags": [
-        "Role-playing (RPG)",
-        "Strategy"
-      ],
-      "retro": false,
-      "date": "2027-03-10T00:00:00",
-      "desc": "Shadow of the Road is a story-driven, turn-based RPG where feudal Japan meets magic and ma",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9wp1.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/1173980"
       },
       "popularity": 22,
       "hypes": 22,
