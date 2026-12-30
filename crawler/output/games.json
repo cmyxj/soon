@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:46:51.907665",
+  "generated_at": "2026-12-30T05:43:20.943385",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -27,8 +27,8 @@
         "pc": "https://store.steampowered.com/app/2769570",
         "ps": "https://store.playstation.com/en-us/concept/10015869"
       },
-      "popularity": 469,
-      "hypes": 469,
+      "popularity": 470,
+      "hypes": 470,
       "rating": null
     },
     {
@@ -38,8 +38,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Platform",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 139,
-      "hypes": 139,
+      "popularity": 140,
+      "hypes": 140,
       "rating": null
     },
     {
@@ -129,8 +129,8 @@
         "pc": "https://store.steampowered.com/app/4814120",
         "ps": "https://store.playstation.com/en-us/concept/10009022"
       },
-      "popularity": 117,
-      "hypes": 117,
+      "popularity": 118,
+      "hypes": 118,
       "rating": null
     },
     {
@@ -151,8 +151,8 @@
       "store": {
         "ps": "https://store.playstation.com/en-us/concept/10004067"
       },
-      "popularity": 79,
-      "hypes": 79,
+      "popularity": 80,
+      "hypes": 80,
       "rating": null
     },
     {
@@ -162,8 +162,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -189,9 +189,9 @@
       "cat": "new",
       "plats": [
         "ps",
+        "sw2",
         "pc",
-        "sw",
-        "sw2"
+        "sw"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -314,8 +314,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -366,8 +366,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -393,8 +393,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -445,9 +445,9 @@
       "cat": "new",
       "plats": [
         "ps",
+        "sw2",
         "pc",
-        "sw",
-        "sw2"
+        "sw"
       ],
       "tags": [
         "Adventure",
@@ -474,8 +474,8 @@
       "cat": "new",
       "plats": [
         "ps",
-        "pc",
-        "sw2"
+        "sw2",
+        "pc"
       ],
       "tags": [
         "Adventure"
