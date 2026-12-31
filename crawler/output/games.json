@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:15:43.930069",
+  "generated_at": "2026-12-31T05:44:56.204164",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,8 +37,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -134,6 +134,33 @@
       "rating": null
     },
     {
+      "id": 347645,
+      "title": "Out of Words",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "pc",
+        "sw2",
+        "ps"
+      ],
+      "tags": [
+        "Platform",
+        "Adventure"
+      ],
+      "retro": false,
+      "date": "2027-03-31T00:00:00",
+      "desc": "Find your lost voices in a co-op platformer adventure. Together with a friend, via online ",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9xhn.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com",
+        "ps": "https://store.playstation.com/en-us/concept/10005533",
+        "sw2": "https://www.nintendo.com/us/store/products/out-of-words-switch-2/"
+      },
+      "popularity": 82,
+      "hypes": 82,
+      "rating": null
+    },
+    {
       "id": 404058,
       "title": "Until Dawn 2",
       "title_en": null,
@@ -161,8 +188,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -189,8 +216,8 @@
       "cat": "new",
       "plats": [
         "sw",
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -261,6 +288,28 @@
       "rating": null
     },
     {
+      "id": 347638,
+      "title": "Game of Thrones: War for Westeros",
+      "title_en": null,
+      "cat": "new",
+      "plats": [
+        "pc"
+      ],
+      "tags": [
+        "Strategy"
+      ],
+      "retro": false,
+      "date": "2027-03-31T00:00:00",
+      "desc": "Classic real-time strategy in the world of Westeros. Conquer the Seven Kingdoms solo, or i",
+      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9xgm.jpg",
+      "store": {
+        "pc": "https://store.steampowered.com/app/2838950"
+      },
+      "popularity": 50,
+      "hypes": 50,
+      "rating": null
+    },
+    {
       "id": 403990,
       "title": "Clutch",
       "title_en": null,
@@ -303,8 +352,8 @@
       "store": {
         "sw2": "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/?slug=metroid-ravenous-switch-2"
       },
-      "popularity": 35,
-      "hypes": 35,
+      "popularity": 37,
+      "hypes": 37,
       "rating": null
     },
     {
@@ -313,8 +362,8 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -365,8 +414,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -392,8 +441,8 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -434,8 +483,8 @@
         "pc": "https://store.steampowered.com/app/1963680/",
         "ps": "https://store.playstation.com/en-us/concept/10006022/"
       },
-      "popularity": 29,
-      "hypes": 29,
+      "popularity": 30,
+      "hypes": 30,
       "rating": null
     },
     {
@@ -445,8 +494,8 @@
       "cat": "new",
       "plats": [
         "sw",
-        "sw2",
         "pc",
+        "sw2",
         "ps"
       ],
       "tags": [
@@ -465,57 +514,6 @@
       },
       "popularity": 28,
       "hypes": 28,
-      "rating": null
-    },
-    {
-      "id": 434476,
-      "title": "Resident Evil Requiem: Echoes of Spencer",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "sw2",
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-03-19T00:00:00",
-      "desc": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing ",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coe1cz.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/5857750/Resident_Evil_Requiem_Echoes_of_Spencer/",
-        "ps": "https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEMDLC0100",
-        "sw2": "https://www.nintendo.com"
-      },
-      "popularity": 22,
-      "hypes": 22,
-      "rating": null
-    },
-    {
-      "id": 361840,
-      "title": "Road Kings",
-      "title_en": null,
-      "cat": "new",
-      "plats": [
-        "pc",
-        "ps"
-      ],
-      "tags": [
-        "Simulator",
-        "Adventure"
-      ],
-      "retro": false,
-      "date": "2027-03-11T00:00:00",
-      "desc": "Drive a 40-ton semi hauling cargo across the coastal plains of the American South, managin",
-      "cover": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coaaxo.jpg",
-      "store": {
-        "pc": "https://store.steampowered.com/app/2141130/",
-        "ps": "https://store.playstation.com/en-us/concept/10011951"
-      },
-      "popularity": 22,
-      "hypes": 22,
       "rating": null
     }
   ]
