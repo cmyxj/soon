@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:40:56.035317",
+  "generated_at": "2027-01-01T06:05:13.834755",
   "min_hypes": 5,
   "top_n": 20,
   "big_hypes": 120,
@@ -37,9 +37,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -79,8 +79,8 @@
         "pc": "https://store.steampowered.com/app/4260840",
         "ps": "https://store.playstation.com/en-us/concept/10017939"
       },
-      "popularity": 140,
-      "hypes": 140,
+      "popularity": 141,
+      "hypes": 141,
       "rating": null
     },
     {
@@ -104,8 +104,8 @@
         "pc": "https://store.steampowered.com/app/2590240/",
         "ps": "https://store.playstation.com/en-us/concept/10009337"
       },
-      "popularity": 136,
-      "hypes": 136,
+      "popularity": 138,
+      "hypes": 138,
       "rating": null
     },
     {
@@ -139,9 +139,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Platform",
@@ -188,9 +188,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -215,9 +215,9 @@
       "title_en": "Witchbrook",
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
         "ps",
+        "sw2",
         "sw"
       ],
       "tags": [
@@ -283,8 +283,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10014259",
         "sw": "https://www.nintendo.com"
       },
-      "popularity": 53,
-      "hypes": 53,
+      "popularity": 52,
+      "hypes": 52,
       "rating": null
     },
     {
@@ -362,9 +362,9 @@
       "title_en": "Armatus",
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -379,8 +379,8 @@
         "ps": "https://store.playstation.com/en-us/concept/10017555",
         "sw2": "https://www.nintendo.com"
       },
-      "popularity": 35,
-      "hypes": 35,
+      "popularity": 36,
+      "hypes": 36,
       "rating": null
     },
     {
@@ -414,9 +414,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -441,9 +441,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
-        "ps"
+        "ps",
+        "sw2"
       ],
       "tags": [
         "Role-playing (RPG)",
@@ -493,9 +493,9 @@
       "title_en": null,
       "cat": "new",
       "plats": [
-        "sw2",
         "pc",
         "ps",
+        "sw2",
         "sw"
       ],
       "tags": [
